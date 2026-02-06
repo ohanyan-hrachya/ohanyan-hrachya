@@ -1,7 +1,7 @@
 # Hi, I’m Hrachya Ohanyan 👋  
-### Senior Frontend Engineer | React • TypeScript • Web3 • UI Systems
+### Senior Software Engineer | React • TypeScript • Web3 • UI Systems
 
-Frontend engineer with **7+ years of experience** building scalable web applications, complex dashboards, and design systems used in production environments.  
+Software engineer with **7+ years of experience** building scalable web applications, complex dashboards, and design systems used in production environments.  
 I specialize in **React & TypeScript**, modern state management, and data-driven UI architectures.  
 Experienced in **Web3 integrations**, SDK development, and canvas-based visualizations.
 

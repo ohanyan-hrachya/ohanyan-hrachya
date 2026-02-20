@@ -90,7 +90,7 @@ Experienced in **Web3 integrations**, SDK development, and canvas-based visualiz
 ## 🌐 Links
 
 - 🌍 Portfolio: https://hrachya-ohanyan.vercel.app
-- 💼 LinkedIn: *(add link if you want)*
+- 💼 LinkedIn: https://www.linkedin.com/in/hrach-ohanyan
 - 📫 Email: hrach.ohanyan.h@gmail.com
 
 ---

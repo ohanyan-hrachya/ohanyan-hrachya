@@ -96,6 +96,4 @@ Northern University (2019 – 2023)
 College of National Polytechnic University (2014 – 2017)
 
 ---
-
 ⭐ If you’re interested in scalable full-stack systems, AI-native workflows, Web3 UI, or clean architecture — feel free to explore my repositories or reach out.
-```
